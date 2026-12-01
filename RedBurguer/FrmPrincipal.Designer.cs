@@ -66,9 +66,9 @@
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.Location = new System.Drawing.Point(46, 136);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(267, 29);
+            this.label1.Size = new System.Drawing.Size(187, 29);
             this.label1.TabIndex = 3;
-            this.label1.Text = "Usuário (Administrador)";
+            this.label1.Text = "Usuário (Edson)";
             // 
             // txtNome
             // 
@@ -93,9 +93,9 @@
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.Location = new System.Drawing.Point(371, 136);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(82, 29);
+            this.label2.Size = new System.Drawing.Size(143, 29);
             this.label2.TabIndex = 5;
-            this.label2.Text = "Senha";
+            this.label2.Text = "Senha (123)";
             // 
             // panel1
             // 
